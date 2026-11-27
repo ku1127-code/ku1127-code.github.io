@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Why the (n + 1) finite-sample correction matters in split conformal prediction">
+<title>Why the (n + 1) finite-sample correction matters in split conformal prediction — Keza Uwase</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script defer src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#notes">Notes</a>
+      <a href="../index.html#education">Education</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">Dark</button>
+  </div>
+</header>
+<main id="main" class="article-shell">
+  <a class="back-link" href="../index.html#notes">&larr; Back to homepage</a>
+  <h1>Why the (n + 1) finite-sample correction matters in split conformal prediction</h1>
+  <p>In split conformal prediction with n calibration nonconformity scores, taking the empirical (1 - alpha) quantile without the ceil((n + 1)(1 - alpha)) / n adjustment systematically under-covers when n is moderate. Under exchangeability of calibration and test points, the rank of the test score among all n + 1 scores is uniform over {1, ..., n + 1}, which immediately yields the exact finite-sample guarantee P(Y_test in C(X_test)) >= 1 - alpha. Temperature scaling does not change argmax accuracy, yet it reshapes probability scores so conformal sets remain compact where the model is genuinely confident.</p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Keza Uwase &middot; University of Rwanda</span>
+    <span>Clarity Through Evidence</span>
+  </div>
+</footer>
+</body>
+</html>

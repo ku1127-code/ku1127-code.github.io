@@ -1,2 +1,3 @@
-# ku1127-code.github.io
-Personal academic homepage of Keza Uwase (University of Rwanda).
+# Keza Uwase — Academic Homepage
+
+Personal academic homepage hosted at https://ku1127-code.github.io/.

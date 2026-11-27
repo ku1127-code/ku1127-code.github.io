@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Measuring BPE token fertility and compression gaps on morphologically rich Kinyarwanda vocabulary samples.">
+<title>Low-Resource Tokenization Study — Keza Uwase</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script defer src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#notes">Notes</a>
+      <a href="../index.html#education">Education</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">Dark</button>
+  </div>
+</header>
+<main id="main" class="article-shell">
+  <a class="back-link" href="../index.html#projects">&larr; Back to homepage</a>
+  <h1>Low-Resource Tokenization Study</h1>
+  <p>Measuring BPE token fertility and compression gaps on morphologically rich Kinyarwanda vocabulary samples.</p>
+  <figure class="figure-card">
+    <img src="../assets/img/tokenization-fertility.png" width="1200" height="720" alt="Low-Resource Tokenization Study figure">
+    <figcaption>Generated directly from the reproducible Python benchmark in <code>low-resource-tokenization-study</code>.</figcaption>
+  </figure>
+  <h2>Overview</h2>
+  <p>When a subword BPE vocabulary is trained primarily on English text, increasing merge budgets steadily reduces English fertility while leaving agglutinative Kinyarwanda words heavily fragmented into short subwords.</p>
+  <h2>Reproduce locally</h2>
+  <pre><code>git clone https://github.com/ku1127-code/low-resource-tokenization-study.git
+cd low-resource-tokenization-study
+python -m unittest discover -s tests -v
+python demo.py</code></pre>
+  <p><a class="pill-link" href="https://github.com/ku1127-code/low-resource-tokenization-study" target="_blank" rel="noopener">View source on GitHub &rarr;</a></p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Keza Uwase &middot; University of Rwanda</span>
+    <span>Clarity Through Evidence</span>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Zero-dependency BM25 scoring and reproducible Recall@k, MRR@k, and nDCG@k evaluation.">
+<title>Retrieval Eval Sandbox — Keza Uwase</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script defer src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#notes">Notes</a>
+      <a href="../index.html#education">Education</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">Dark</button>
+  </div>
+</header>
+<main id="main" class="article-shell">
+  <a class="back-link" href="../index.html#projects">&larr; Back to homepage</a>
+  <h1>Retrieval Eval Sandbox</h1>
+  <p>Zero-dependency BM25 scoring and reproducible Recall@k, MRR@k, and nDCG@k evaluation.</p>
+  <figure class="figure-card">
+    <img src="../assets/img/retrieval-metrics.png" width="1200" height="720" alt="Retrieval Eval Sandbox figure">
+    <figcaption>Generated directly from the reproducible Python benchmark in <code>retrieval-eval-sandbox</code>.</figcaption>
+  </figure>
+  <h2>Overview</h2>
+  <p>This repository provides a small, inspectable BM25 index alongside tie-deterministic implementations of Recall@k, MRR@k, and graded nDCG@k so retrieval experiments can be checked without hidden library defaults.</p>
+  <h2>Reproduce locally</h2>
+  <pre><code>git clone https://github.com/ku1127-code/retrieval-eval-sandbox.git
+cd retrieval-eval-sandbox
+python -m unittest discover -s tests -v
+python demo.py</code></pre>
+  <p><a class="pill-link" href="https://github.com/ku1127-code/retrieval-eval-sandbox" target="_blank" rel="noopener">View source on GitHub &rarr;</a></p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Keza Uwase &middot; University of Rwanda</span>
+    <span>Clarity Through Evidence</span>
+  </div>
+</footer>
+</body>
+</html>

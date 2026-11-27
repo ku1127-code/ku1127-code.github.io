@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Comparing expected calibration error (ECE), temperature scaling, and finite-sample split conformal prediction sets.">
+<title>Conformal Calibration Lab — Keza Uwase</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script defer src="../assets/js/site.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <nav aria-label="Main navigation">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#research">Research</a>
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#notes">Notes</a>
+      <a href="../index.html#education">Education</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Toggle color theme" aria-pressed="false">Dark</button>
+  </div>
+</header>
+<main id="main" class="article-shell">
+  <a class="back-link" href="../index.html#projects">&larr; Back to homepage</a>
+  <h1>Conformal Calibration Lab</h1>
+  <p>Comparing expected calibration error (ECE), temperature scaling, and finite-sample split conformal prediction sets.</p>
+  <figure class="figure-card">
+    <img src="../assets/img/conformal-calibration.png" width="1200" height="720" alt="Conformal Calibration Lab figure">
+    <figcaption>Generated directly from the reproducible Python benchmark in <code>conformal-calibration-lab</code>.</figcaption>
+  </figure>
+  <h2>Overview</h2>
+  <p>On the 1,500-example synthetic overconfident multi-class benchmark (scale = 2.5), golden-section temperature scaling recovers T* = 2.4991, lowering test NLL from 1.6334 to 1.2781 and ECE from 0.233 to 0.0234. Split conformal prediction sets then track the nominal 1 - alpha coverage line closely across alpha in [0.05, 0.30].</p>
+  <h2>Reproduce locally</h2>
+  <pre><code>git clone https://github.com/ku1127-code/conformal-calibration-lab.git
+cd conformal-calibration-lab
+python -m unittest discover -s tests -v
+python demo.py</code></pre>
+  <p><a class="pill-link" href="https://github.com/ku1127-code/conformal-calibration-lab" target="_blank" rel="noopener">View source on GitHub &rarr;</a></p>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <span>Keza Uwase &middot; University of Rwanda</span>
+    <span>Clarity Through Evidence</span>
+  </div>
+</footer>
+</body>
+</html>
